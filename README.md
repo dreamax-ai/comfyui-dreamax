@@ -8,6 +8,10 @@ Custom nodes and ready-to-use workflows for image generation, video generation, 
 
 These nodes, example workflows, and setup instructions provide a **starting reference for customers integrating the DreamAX API with ComfyUI**. Adapt and extend the examples for your own workflows. This is not an SDK covering every DreamAX API.
 
+## DreamAX node workflow example
+
+![DreamAX node workflow example in ComfyUI](docs/images/image-generation-workflow.png)
+
 ## Before you start
 
 - **Each execution of a generation template starts a new generation.** Running it again, even with the same prompt, may consume Credits. Execution identifiers are managed automatically.

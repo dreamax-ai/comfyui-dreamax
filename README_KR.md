@@ -8,6 +8,10 @@
 
 **DreamAX API를 ComfyUI에서 처음 사용하는 고객을 위한 기본 연동 레퍼런스**로, 노드·예제 워크플로우·설치 가이드를 제공합니다. 예제를 바탕으로 작업 환경에 맞게 확장하여 활용할 수 있으며, 전체 DreamAX API를 모두 구현한 SDK는 아닙니다.
 
+## DreamAX 노드 구성 예시
+
+![ComfyUI의 DreamAX 노드 구성 예시](docs/images/image-generation-workflow.png)
+
 ## 먼저 알아둘 동작
 
 - **생성 템플릿은 실행할 때마다 새 생성입니다.** 같은 프롬프트라도 다시 실행하면 Credit이 차감될 수 있습니다. 실행 번호를 직접 만들 필요는 없습니다.
